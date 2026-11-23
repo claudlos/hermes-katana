@@ -1,42 +1,42 @@
 {
-  "hermes_commit": "57775e9e161087dbe55e096c038f512233c03381",
-  "captured_at": "2026-06-09T23:40:58+00:00",
+  "hermes_commit": "8da31006f3bcf70d0df05fb2b5a334eec4db2e07",
+  "captured_at": "2026-11-23T12:15:55+00:00",
   "files": {
     "gateway/platforms/base.py": {
-      "sha256": "1cafcf46f72330a4218bed7f30788f1b427b2a872021da57806edd7b04567abd",
-      "size": 207206
+      "sha256": "9820518ed01e88737dd07bc0927ed63d949a41bbbc851f012af5e79159c29bec",
+      "size": 269897
     },
     "gateway/run.py": {
-      "sha256": "92c77921759632c1f52e1e1ddf4c5ad2ea3d877de7eab18f26583d2f3371ea7a",
-      "size": 757326
+      "sha256": "6998ebb4f65a8dfe7d4bcf5e88ac3868393c497b2022c59ec499846b17c586c4",
+      "size": 270210
     },
     "hermes_cli/__init__.py": {
-      "sha256": "afa14ed30f6a1f4454e5740dca24b7e37c4d6e45c875026eafa89ae057d958c2",
-      "size": 1501
+      "sha256": "980efcc4bd80193e3258b85df02262e39de771352db445c7f3cad56bf6b41eb4",
+      "size": 3609
     },
     "hermes_cli/banner.py": {
-      "sha256": "e00aad1540ce0be573535b066fbaa508eb0cb6a020e225c2c620c09e66770018",
-      "size": 31946
+      "sha256": "1d1b0cde2aa2716584974f61126709efc4bca18c69ebd34e02b6cca786a1ba92",
+      "size": 38001
     },
     "model_tools.py": {
-      "sha256": "efe7382a4e113412a2b9a82931bc02f8b14c1d56758d5c8250ff7391c8b8079a",
-      "size": 55913
+      "sha256": "49c91ba31bcaea00732c58387b307e09aaf7e5057f428ae2eca443b93e14d7a7",
+      "size": 53190
     },
     "pyproject.toml": {
-      "sha256": "c680666e918a39067c789889552aa147dd65bcc2a63c59c28d54cac53e8b7413",
-      "size": 17041
+      "sha256": "d018a56c3a520b9afeb92e2211501eb98451dd0d3658db899bc58343c8d781eb",
+      "size": 44692
     },
     "tools/environments/docker.py": {
-      "sha256": "b388581f2240031868c8058c6102707b3f17b445ed33069f0cbad407fa478412",
-      "size": 57250
+      "sha256": "7817d998da3c9ee8171bff106a9637e9160ee7823e54281bcbf65042b5f45cc6",
+      "size": 73045
     },
     "tools/registry.py": {
-      "sha256": "1fff28948e5714763c26279f40a0188b657243942f8ad8e157a672c453515aef",
-      "size": 24759
+      "sha256": "85566ae8e9ab5b15423e0d6ab81b98ee8098c37a4f65275023d48390b4eff570",
+      "size": 61980
     },
     "tools/terminal_tool.py": {
-      "sha256": "c4d053433aa66c26a3d5ddfd092343c92da3cfb32147afb401b4f8187e4a8ab1",
-      "size": 117279
+      "sha256": "5bf07a049ece0b5ed23bba9e592a87d4c2a81ac46e241447db02fb2ec9eb146a",
+      "size": 94018
     }
   }
 }
